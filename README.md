@@ -55,7 +55,7 @@ macOS / Linux：
 
 ```bash
 mkdir -p ~/.config/opencode/skills
-git clone https://github.com/<your-name>/secondhand-hunter.git \
+git clone https://github.com/Allen642/secondhand-hunter.git \
   ~/.config/opencode/skills/secondhand-hunter
 ```
 
@@ -63,7 +63,7 @@ Windows PowerShell：
 
 ```powershell
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.config\opencode\skills" | Out-Null
-git clone https://github.com/<your-name>/secondhand-hunter.git `
+git clone https://github.com/Allen642/secondhand-hunter.git `
   "$env:USERPROFILE\.config\opencode\skills\secondhand-hunter"
 ```
 
